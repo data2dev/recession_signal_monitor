@@ -1,14 +1,14 @@
 {
-  "run_date": "2026-12-02",
-  "run_utc": "2026-12-02T13:07:37Z",
+  "run_date": "2026-12-03",
+  "run_utc": "2026-12-03T17:20:31Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
   "signals_available": 4,
   "signals": [
     {
-      "value": 0.61,
-      "asof": "2026-11-30",
+      "value": 0.74,
+      "asof": "2026-12-02",
       "status": "weak",
       "reason": "Positive now (+0.68 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
       "metric": 0.678,
@@ -31,11 +31,11 @@
       "rule": "OECD composite leading indicator, US (100 = long-run trend). warning: below 100 and lower than 6 months earlier weak: lower than 3 months earlier, or below 100 calm: above 100 and not falling"
     },
     {
-      "value": 3.6,
-      "asof": "2026-11-30",
+      "value": 3.48,
+      "asof": "2026-12-02",
       "status": "weak",
-      "reason": "3.60%, which is +1.00 pts above its 12-month low of 2.60%.",
-      "metric": 1.0,
+      "reason": "3.48%, which is +0.88 pts above its 12-month low of 2.60%.",
+      "metric": 0.88,
       "stale": false,
       "key": "credit_spread",
       "label": "High-yield credit spread",
@@ -43,12 +43,12 @@
       "rule": "ICE BofA US High Yield option-adjusted spread (FRED BAMLH0A0HYM2), percent. warning: 1.5+ pts above its 12-month low, or above 5.0% weak: 0.75+ pts above its 12-month low, or above 4.0% calm: otherwise"
     },
     {
-      "value": 196000,
-      "asof": "2026-11-21",
+      "value": 194000,
+      "asof": "2026-11-28",
       "status": "calm",
-      "reason": "4-week average 196,000, which is +0.4% versus its 12-month low of 195,250.",
-      "metric": 0.0038,
-      "latest_week": 189000,
+      "reason": "4-week average 194,000, which is +0.0% versus its 12-month low of 194,000.",
+      "metric": 0.0,
+      "latest_week": 181000,
       "stale": false,
       "key": "jobless_claims",
       "label": "Initial jobless claims",
