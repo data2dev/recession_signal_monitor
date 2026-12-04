@@ -1,17 +1,17 @@
 {
-  "run_date": "2026-12-03",
-  "run_utc": "2026-12-03T17:20:31Z",
+  "run_date": "2026-12-04",
+  "run_utc": "2026-12-04T22:33:26Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
   "signals_available": 4,
   "signals": [
     {
-      "value": 0.74,
-      "asof": "2026-12-02",
+      "value": 0.67,
+      "asof": "2026-12-04",
       "status": "weak",
       "reason": "Positive now (+0.68 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
-      "metric": 0.678,
+      "metric": 0.677,
       "stale": false,
       "key": "yield_curve",
       "label": "Yield curve (10y - 3m)",
@@ -32,7 +32,7 @@
     },
     {
       "value": 3.48,
-      "asof": "2026-12-02",
+      "asof": "2026-12-03",
       "status": "weak",
       "reason": "3.48%, which is +0.88 pts above its 12-month low of 2.60%.",
       "metric": 0.88,
@@ -56,11 +56,11 @@
       "rule": "Initial jobless claims (FRED ICSA), weekly, seasonally adjusted. Uses the 4-week average versus its lowest point in the past 12 months. warning: 20%+ above the 12-month low weak: 10%+ above the 12-month low calm: otherwise"
     },
     {
-      "value": 0.0,
-      "asof": "2026-10",
+      "value": -0.03,
+      "asof": "2026-11",
       "status": "calm",
-      "reason": "0.00, well below the 0.50 trigger.",
-      "metric": 0.0,
+      "reason": "-0.03, well below the 0.50 trigger.",
+      "metric": -0.03,
       "stale": false,
       "key": "sahm",
       "label": "Sahm rule (confirmation)",
