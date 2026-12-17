@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-16",
-  "run_utc": "2026-12-16T22:39:48Z",
+  "run_date": "2026-12-17",
+  "run_utc": "2026-12-17T19:46:49Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
@@ -31,11 +31,11 @@
       "rule": "OECD composite leading indicator, US (100 = long-run trend). warning: below 100 and lower than 6 months earlier weak: lower than 3 months earlier, or below 100 calm: above 100 and not falling"
     },
     {
-      "value": 3.91,
-      "asof": "2026-12-15",
+      "value": 3.89,
+      "asof": "2026-12-16",
       "status": "weak",
-      "reason": "3.91%, which is +1.31 pts above its 12-month low of 2.60%.",
-      "metric": 1.31,
+      "reason": "3.89%, which is +1.29 pts above its 12-month low of 2.60%.",
+      "metric": 1.29,
       "stale": false,
       "key": "credit_spread",
       "label": "High-yield credit spread",
@@ -43,12 +43,12 @@
       "rule": "ICE BofA US High Yield option-adjusted spread (FRED BAMLH0A0HYM2), percent. warning: 1.5+ pts above its 12-month low, or above 5.0% weak: 0.75+ pts above its 12-month low, or above 4.0% calm: otherwise"
     },
     {
-      "value": 191750,
-      "asof": "2026-12-05",
+      "value": 187000,
+      "asof": "2026-12-12",
       "status": "calm",
-      "reason": "4-week average 191,750, which is +0.0% versus its 12-month low of 191,750.",
+      "reason": "4-week average 187,000, which is +0.0% versus its 12-month low of 187,000.",
       "metric": 0.0,
-      "latest_week": 193000,
+      "latest_week": 181000,
       "stale": false,
       "key": "jobless_claims",
       "label": "Initial jobless claims",
