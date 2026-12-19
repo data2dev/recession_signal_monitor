@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-18",
-  "run_utc": "2026-12-18T19:49:38Z",
+  "run_date": "2026-12-19",
+  "run_utc": "2026-12-19T19:12:28Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
@@ -12,7 +12,7 @@
       "status": "weak",
       "reason": "Positive now (+0.60 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
       "metric": 0.596,
-      "stale": false,
+      "stale": true,
       "key": "yield_curve",
       "label": "Yield curve (10y - 3m)",
       "forward": true,
@@ -36,7 +36,7 @@
       "status": "weak",
       "reason": "3.71%, which is +1.11 pts above its 12-month low of 2.60%.",
       "metric": 1.11,
-      "stale": false,
+      "stale": true,
       "key": "credit_spread",
       "label": "High-yield credit spread",
       "forward": true,
@@ -49,7 +49,7 @@
       "reason": "4-week average 187,000, which is +0.0% versus its 12-month low of 187,000.",
       "metric": 0.0,
       "latest_week": 181000,
-      "stale": false,
+      "stale": true,
       "key": "jobless_claims",
       "label": "Initial jobless claims",
       "forward": true,
@@ -61,12 +61,17 @@
       "status": "calm",
       "reason": "-0.03, well below the 0.50 trigger.",
       "metric": -0.03,
-      "stale": false,
+      "stale": true,
       "key": "sahm",
       "label": "Sahm rule (confirmation)",
       "forward": false,
       "rule": "Real-time Sahm rule (FRED SAHMREALTIME), percentage points. A confirmation signal, not counted in the forward score. warning: 0.50+ (rule triggered; historically a recession is under way) weak: 0.30+ calm: otherwise"
     }
   ],
-  "errors": []
+  "errors": [
+    "yield_curve: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M: curl: (22) The requested URL returned error: 403",
+    "credit_spread: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2: curl: (22) The requested URL returned error: 403",
+    "jobless_claims: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA: curl: (22) The requested URL returned error: 403",
+    "sahm: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME: curl: (22) The requested URL returned error: 403"
+  ]
 }
