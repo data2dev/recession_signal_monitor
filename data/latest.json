@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-19",
-  "run_utc": "2026-12-19T19:12:28Z",
+  "run_date": "2026-12-20",
+  "run_utc": "2026-12-20T19:25:26Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
@@ -49,7 +49,7 @@
       "reason": "4-week average 187,000, which is +0.0% versus its 12-month low of 187,000.",
       "metric": 0.0,
       "latest_week": 181000,
-      "stale": true,
+      "stale": false,
       "key": "jobless_claims",
       "label": "Initial jobless claims",
       "forward": true,
@@ -71,7 +71,6 @@
   "errors": [
     "yield_curve: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M: curl: (22) The requested URL returned error: 403",
     "credit_spread: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2: curl: (22) The requested URL returned error: 403",
-    "jobless_claims: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA: curl: (22) The requested URL returned error: 403",
     "sahm: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME: curl: (22) The requested URL returned error: 403"
   ]
 }
