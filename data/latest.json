@@ -1,18 +1,18 @@
 {
-  "run_date": "2026-12-20",
-  "run_utc": "2026-12-20T19:25:26Z",
+  "run_date": "2026-12-21",
+  "run_utc": "2026-12-21T22:39:22Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
   "signals_available": 4,
   "signals": [
     {
-      "value": 0.59,
-      "asof": "2026-12-17",
+      "value": 0.57,
+      "asof": "2026-12-21",
       "status": "weak",
-      "reason": "Positive now (+0.60 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
-      "metric": 0.596,
-      "stale": true,
+      "reason": "Positive now (+0.59 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
+      "metric": 0.588,
+      "stale": false,
       "key": "yield_curve",
       "label": "Yield curve (10y - 3m)",
       "forward": true,
@@ -31,12 +31,12 @@
       "rule": "OECD composite leading indicator, US (100 = long-run trend). warning: below 100 and lower than 6 months earlier weak: lower than 3 months earlier, or below 100 calm: above 100 and not falling"
     },
     {
-      "value": 3.71,
-      "asof": "2026-12-17",
+      "value": 3.65,
+      "asof": "2026-12-18",
       "status": "weak",
-      "reason": "3.71%, which is +1.11 pts above its 12-month low of 2.60%.",
-      "metric": 1.11,
-      "stale": true,
+      "reason": "3.65%, which is +1.05 pts above its 12-month low of 2.60%.",
+      "metric": 1.05,
+      "stale": false,
       "key": "credit_spread",
       "label": "High-yield credit spread",
       "forward": true,
@@ -61,16 +61,12 @@
       "status": "calm",
       "reason": "-0.03, well below the 0.50 trigger.",
       "metric": -0.03,
-      "stale": true,
+      "stale": false,
       "key": "sahm",
       "label": "Sahm rule (confirmation)",
       "forward": false,
       "rule": "Real-time Sahm rule (FRED SAHMREALTIME), percentage points. A confirmation signal, not counted in the forward score. warning: 0.50+ (rule triggered; historically a recession is under way) weak: 0.30+ calm: otherwise"
     }
   ],
-  "errors": [
-    "yield_curve: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M: curl: (22) The requested URL returned error: 403",
-    "credit_spread: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2: curl: (22) The requested URL returned error: 403",
-    "sahm: GET failed after 3 attempts: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME: curl: (22) The requested URL returned error: 403"
-  ]
+  "errors": []
 }
