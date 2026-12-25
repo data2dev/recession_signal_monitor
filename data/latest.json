@@ -1,17 +1,17 @@
 {
-  "run_date": "2026-12-24",
-  "run_utc": "2026-12-24T20:41:39Z",
+  "run_date": "2026-12-25",
+  "run_utc": "2026-12-25T20:36:18Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
   "signals_available": 4,
   "signals": [
     {
-      "value": 0.57,
-      "asof": "2026-12-23",
+      "value": 0.58,
+      "asof": "2026-12-24",
       "status": "weak",
       "reason": "Positive now (+0.59 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
-      "metric": 0.589,
+      "metric": 0.593,
       "stale": false,
       "key": "yield_curve",
       "label": "Yield curve (10y - 3m)",
