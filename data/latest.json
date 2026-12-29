@@ -1,17 +1,17 @@
 {
-  "run_date": "2026-12-27",
-  "run_utc": "2026-12-27T19:51:01Z",
+  "run_date": "2026-12-29",
+  "run_utc": "2026-12-29T00:13:22Z",
   "score": 1.0,
   "max_score": 4,
   "level": "low",
   "signals_available": 4,
   "signals": [
     {
-      "value": 0.58,
-      "asof": "2026-12-24",
+      "value": 0.54,
+      "asof": "2026-12-28",
       "status": "weak",
       "reason": "Positive now (+0.59 pts) but was inverted as recently as Aug 2025. Recessions have often begun after the curve re-steepens.",
-      "metric": 0.593,
+      "metric": 0.591,
       "stale": false,
       "key": "yield_curve",
       "label": "Yield curve (10y - 3m)",
@@ -31,11 +31,11 @@
       "rule": "OECD composite leading indicator, US (100 = long-run trend). warning: below 100 and lower than 6 months earlier weak: lower than 3 months earlier, or below 100 calm: above 100 and not falling"
     },
     {
-      "value": 3.55,
-      "asof": "2026-12-23",
+      "value": 3.53,
+      "asof": "2026-12-24",
       "status": "weak",
-      "reason": "3.55%, which is +0.95 pts above its 12-month low of 2.60%.",
-      "metric": 0.95,
+      "reason": "3.53%, which is +0.93 pts above its 12-month low of 2.60%.",
+      "metric": 0.93,
       "stale": false,
       "key": "credit_spread",
       "label": "High-yield credit spread",
